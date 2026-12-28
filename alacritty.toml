@@ -1,3 +1,28 @@
+[general]
+working_directory = "/Users/max/local"
+
+[scrolling]
+history = 40000
+
+[font]
+size = 11.5
+
+[font.normal]
+family = "DejaVu Sans Mono for Powerline"
+style = "Book"
+
+[font.italic]
+family = "DejaVu Sans Mono for Powerline"
+style = "Oblique"
+
+[font.bold]
+family = "DejaVu Sans Mono for Powerline"
+style = "Bold"
+
+[font.bold_italic]
+family = "DejaVu Sans Mono for Powerline"
+style = "Bold Oblique"
+
 [colors.normal]
 black   = '#0d0d0d'
 red     = '#d84526'
