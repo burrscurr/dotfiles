@@ -43,6 +43,10 @@ vim.pack.add({
     "https://github.com/neovim/nvim-lspconfig",
     "https://github.com/nvim-treesitter/nvim-treesitter",
 
+    -- Git ergonomics
+    "https://github.com/tpope/vim-fugitive",
+    "https://github.com/airblade/vim-gitgutter",
+
     -- Syntax highlighting for various languages
     "https://github.com/udalov/kotlin-vim",
     "https://github.com/vim-python/python-syntax",
