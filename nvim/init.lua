@@ -36,7 +36,6 @@ vim.cmd([[
     autocmd Filetype tex setlocal ts=2 sw=2 sts=2 expandtab tw=80 spell spelllang=de_de nonumber
     autocmd Filetype gitcommit setlocal nonumber
     autocmd Filetype gitrebase setlocal nonumber
-    autocmd FileType help wincmd L
 ]])
 
 vim.pack.add({
