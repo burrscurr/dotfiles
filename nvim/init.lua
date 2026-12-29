@@ -12,6 +12,9 @@ vim.cmd.packadd("nvim.undotree")  -- enables :Undotree
 vim.opt.list = true
 vim.opt.listchars = "tab:→·,nbsp:␣,trail:·"
 
+require('vim._core.ui2').enable()
+vim.opt.cmdheight = 0
+
 vim.opt.mouse = 'a'
 vim.opt.termguicolors = true -- enables RGB colors
 vim.cmd("highlight Normal ctermbg=black guibg=black")
