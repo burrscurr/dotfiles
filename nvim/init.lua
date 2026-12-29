@@ -24,6 +24,9 @@ vim.opt.scrolloff = 8         -- always show at least this number of lines above
 
 vim.g.mapleader = " "
 
+-- :te ergonomics
+vim.keymap.set('t', '<Esc><Esc>', [[<C-\><C-n>]])
+
 vim.cmd([[
     autocmd Filetype python setlocal ts=4 sts=4 sw=4 expandtab
     autocmd Filetype html setlocal ts=2 sts=2 sw=2 expandtab
