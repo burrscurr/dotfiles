@@ -5,7 +5,7 @@ XDG_CONFIG_DIR=~/.config
 
 base: zsh nvim tmux git psqlrc zsh-cli-tools
 
-full: base cli-tools-opt lsp-servers alacritty
+full: base cli-tools-opt lsp-servers ghostty
 
 zsh: fzf
 	mkdir -p $(ZSH_THEMES)
@@ -46,9 +46,9 @@ lsp-python: uv
 	uv tool install ruff
 	uv tool install ty
 
-alacritty:
-	mkdir -p $${HOME}/.config/alacritty/
-	install/ln-safe.sh $(DOTFILES)/alacritty.toml $${HOME}/.config/alacritty/alacritty.toml
+ghostty:
+	mkdir -p $(XDG_CONFIG_DIR)/ghostty
+	install/ln-safe.sh $(DOTFILES)/config.ghostty $(XDG_CONFIG_DIR)/ghostty/config.ghostty
 
 cli-tools-opt: uv tldr rg httpie
 
